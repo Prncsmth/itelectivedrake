@@ -2,11 +2,11 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div> <main className="bg-[#050816] text-white">
+    <main className="bg-[#0a0f2c] text-white">
 
       {/* HERO SECTION */}
-      <section className="flex justify-center items-center min-h-screen px-6">
-        <div className="bg-gradient-to-r from-purple-900 to-purple-700 rounded-2xl p-10 max-w-6xl w-full flex flex-col md:flex-row items-center gap-10 shadow-xl">
+      <section className="flex justify-center items-center  px-6">
+        <div className="bg-[#0a0f2c] from-purple-900 to-purple-700 rounded-2xl p-10 max-w-6xl w-full flex flex-col md:flex-row items-center gap-10 shadow-xl">
 
           {/* LEFT */}
           <div className="flex-1">
@@ -64,7 +64,6 @@ export default function Home() {
           View All Projects
         </button>
       </section>
-      </main>
-       </div>
+    </main>
   );
 }
